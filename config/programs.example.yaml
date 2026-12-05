@@ -1,0 +1,7 @@
+# Copy to config/programs.yaml. One entry per department admissions page you want tracked.
+# Only add pages whose robots.txt allows fetching (the crawler checks and skips the rest).
+programs:
+  - {university: "University of Utah", program: "Biomedical Informatics PhD", country: USA,
+     url: "https://medicine.utah.edu/dbmi/academics-education/admissions/phd"}
+  - {university: "Columbia University", program: "DBMI PhD", country: USA,
+     url: "https://www.dbmi.columbia.edu/apply/"}

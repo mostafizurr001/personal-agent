@@ -1,0 +1,31 @@
+# Copy to config/settings.yaml
+paths:
+  db: data/agent.db
+  projects_root: ~/Projects          # folder whose subfolders are auto-synced to GitHub
+  drafts: drafts
+targets:
+  terms: ["Spring 2027", "Fall 2027"]
+  countries:                         # USA only for now; add others back later
+    - USA
+github:
+  visibility: private                # never auto-publish; make public by hand
+  blocked_paths:                     # globs for unpublished work that must not be pushed
+    - "*manuscript*"
+    - "*paper_draft*"
+    - "*submission*"
+    - "*under_review*"
+ollama:
+  host: http://localhost:11434
+  model: qwen2.5:14b
+outreach:
+  max_drafts_per_day: 8
+discovery:
+  max_new: 40                        # new candidate pages added per `discover` run
+  fields:
+    - biomedical informatics
+    - health informatics
+    - industrial and systems engineering
+    - health data science
+    - machine learning healthcare
+    - bioinformatics
+    - biomedical engineering

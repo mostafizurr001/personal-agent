@@ -1,0 +1,16 @@
+# Personal data - never commit
+config/profile*.yaml
+!config/profile*.example.yaml
+config/settings.yaml
+data/
+drafts/
+logs/
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+reports/
+
+# personal search lists
+config/programs.yaml
